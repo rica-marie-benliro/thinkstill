@@ -4,3 +4,4 @@ thinkstill-website/public/videos/hero.mp4
 thinkstill-website/public/videos/hero.webm
 .vercel
 .env*
+thinkstill-website/node_modules/
