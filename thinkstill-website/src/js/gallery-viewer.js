@@ -1,5 +1,5 @@
 export function initGalleryViewer() {
-  const tracks = document.querySelectorAll("#gallery .stagger");
+  const tracks = document.querySelectorAll("#gallery .stagger, .site-gallery");
   if (!tracks.length) return;
 
   const dialog = document.createElement("dialog");
@@ -51,6 +51,7 @@ export function initGalleryViewer() {
     track.querySelectorAll(".photo[data-src]").forEach((photo) => {
       photo.setAttribute("role", "button");
       photo.setAttribute("aria-haspopup", "dialog");
+      if (!photo.hasAttribute("tabindex")) photo.tabIndex = 0;
     });
 
     track.addEventListener("click", (event) => {

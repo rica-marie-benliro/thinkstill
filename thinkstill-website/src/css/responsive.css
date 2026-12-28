@@ -187,9 +187,18 @@
     gap: 14px;
     padding: 16px;
   }
-  .about .photo.wide {
-    height: 220px;
-    margin-top: 0;
+  .about-video-section {
+    padding: 56px 16px;
+  }
+  .about-video-section .about-video {
+    margin-top: 24px;
+  }
+  .about-video-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 16px 0;
   }
   h1 {
     letter-spacing: -0.04em;
@@ -289,6 +298,15 @@
   }
 }
 @media (max-width: 639px) {
+  .about-video-section {
+    padding: 40px 8px;
+  }
+  .about-video-section .about-video {
+    margin-top: 20px;
+  }
+  .about-video-cta {
+    margin-top: 20px;
+  }
   .stagger {
     grid-template-rows: minmax(0, 1fr);
     height: clamp(260px, 72vw, 400px);

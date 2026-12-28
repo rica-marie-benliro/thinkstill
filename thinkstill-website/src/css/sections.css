@@ -525,7 +525,7 @@
 .about-intro,
 .about-profile,
 .about-story,
-.about > .photo.wide {
+.about-video-section {
   grid-column: 1 / -1;
 }
 .about-profile,
@@ -666,10 +666,67 @@
 .step p {
   font-size: 14px;
 }
-.about .photo.wide {
-  height: 360px;
-  margin-top: 40px;
+.about-video-section {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 72px clamp(16px, 3vw, 40px);
+  box-sizing: border-box;
+  display: grid;
+  gap: 0;
+}
+.about-video-section > * {
+  width: 100%;
+  max-width: 1100px;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+.about-video-heading {
+  text-align: center;
+}
+.about-video-heading h3 {
+  font-size: clamp(24px, 3vw, 32px);
+}
+.about-video-heading p {
+  max-width: 720px;
+  margin: 12px auto 0;
+}
+.about-video-section .about-video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin-top: 32px;
+  overflow: hidden;
   border-radius: var(--r);
+}
+.about-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  object-position: center;
+  border-radius: inherit;
+}
+.about-video-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 32px;
+  padding: 24px 0;
+}
+.about-video-cta-copy {
+  min-width: 0;
+}
+.about-video-cta h3 {
+  font-size: 22px;
+}
+.about-video-cta p {
+  max-width: 640px;
+  margin-top: 8px;
 }
 
 /* faq */
